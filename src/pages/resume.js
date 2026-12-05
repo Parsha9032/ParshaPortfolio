@@ -4,7 +4,9 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import site from '../../data/site.json';
 
-const portfolioUrl = `${process.env.NEXT_PUBLIC_SITE_URL || 'https://example.netlify.app'}${process.env.BASE_PATH || ''}`;
+const portfolioUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://parsha9032.github.io/ParshaPortfolio/'
+).replace(/\/$/, '');
 const resumeUrl = (site.resumePdf || '/resume.pdf').startsWith('/')
   ? `${process.env.BASE_PATH || ''}${site.resumePdf}`
   : site.resumePdf;

@@ -1,7 +1,9 @@
 import Head from 'next/head';
 import site from '../../data/site.json';
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://example.netlify.app';
+const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://parsha9032.github.io/ParshaPortfolio/'
+).replace(/\/$/, '');
 
 export default function Seo({
   title = `${site.name} — ${site.title}`,
