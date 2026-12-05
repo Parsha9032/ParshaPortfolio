@@ -14,7 +14,7 @@
   "bio": "Technical Lead at HCLTech with 9+ years of experience delivering Java, Spring Boot, and microservices solutions for Life & Health Insurance platforms. My work includes Spring Boot upgrades, security vulnerability fixes, Mainframe-to-Spring-Batch migration, Java feature implementation, and DataStage ETL development. I have also created GenAI agents for security vulnerability remediation and JIRA issue explanation, alongside practical Claude, OpenAI, Gemini, and MCP workflows.",
   "skills": {
     "technical": [
-      "Java 17",
+      "Java",
       "Spring Boot",
       "Spring Batch",
       "Java Batch (JSR-352)",
