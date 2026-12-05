@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://example.netlify.app/sitemap.xml
+Sitemap: https://parsha9032.github.io/ParshaPortfolio/sitemap.xml
