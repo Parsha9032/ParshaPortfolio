@@ -11,7 +11,7 @@
     "linkedin": "https://www.linkedin.com/in/parsharamulu-mangol-a753683aa/",
     "x": "https://x.com/Parshu9032"
   },
-  "bio": "Technical Lead at HCLTech with 9+ years of experience designing Java, Spring Boot, and microservices solutions for Life & Health Insurance platforms. I have led 12 microservices, modernized 3 mainframe modules, migrated 9 legacy systems, and built practical GenAI workflows using Claude, OpenAI, Gemini, and MCP servers to improve engineering delivery.",
+  "bio": "Technical Lead at HCLTech with 9+ years of experience delivering Java, Spring Boot, and microservices solutions for Life & Health Insurance platforms. My work includes Spring Boot upgrades, security vulnerability fixes, Mainframe-to-Spring-Batch migration, Java feature implementation, and DataStage ETL development. I have also created GenAI agents for security vulnerability remediation and JIRA issue explanation, alongside practical Claude, OpenAI, Gemini, and MCP workflows.",
   "skills": {
     "technical": [
       "Java 17",

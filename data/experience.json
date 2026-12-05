@@ -7,10 +7,11 @@
       "start": "2024-04",
       "end": "Present",
       "highlights": [
-        "Leading design and delivery of 12 microservices for Life & Health Insurance systems using Java and Spring Boot.",
+        "Guided the design and delivery of 12 microservices for Life & Health Insurance systems using Java and Spring Boot.",
+        "Performed Spring Boot version upgrades and resolved security vulnerabilities across application components and dependencies.",
         "Modernized 3 Mainframe modules and migrated 9 legacy systems into Java-based services for improved maintainability and performance.",
         "Integrated GenAI tools such as GitHub Copilot and Claude AI to accelerate development and reduce boilerplate work.",
-        "Mentored a team of 4 engineers and independently resolved critical security vulnerabilities with no prior team knowledge of the fix approach."
+        "Mentored a team of 4 engineers and resolved critical security vulnerabilities with limited existing guidance."
       ]
     },
     {
@@ -21,7 +22,8 @@
       "end": "2024-03",
       "highlights": [
         "Built Kafka-based event-driven microservices to capture real-time member updates and synchronize downstream systems.",
-        "Contributed to end-to-end feature implementation across the insurance platform in a 9-member team.",
+        "Migrated Mainframe batch jobs to Spring Batch jobs and implemented Java features across the insurance platform.",
+        "Delivered Java and IBM DataStage ETL feature implementation tasks with a 9-member team.",
         "Worked on digital transformation, IT modernization, data management, and member experience UI initiatives."
       ]
     },
@@ -33,7 +35,7 @@
       "end": "2020-02",
       "highlights": [
         "Developed and maintained backend services for insurance policy processing and member workflows.",
-        "Contributed to ETL jobs generating XML data and loading into DB for business-critical integrations."
+        "Implemented Java features and DataStage ETL jobs for XML generation and database loading in business-critical integrations."
       ]
     }
   ],
@@ -151,7 +153,7 @@
       "org": "Applied engineering initiatives",
       "date": "Ongoing",
       "category": "Applied AI",
-      "description": "Built practical GenAI workflows with Claude, OpenAI, Gemini, and MCP servers; created specialized agents for security vulnerability fixes, code quality and standards, Jira analysis, and technical documentation."
+      "description": "Created specialized GenAI agents for security vulnerability remediation and JIRA issue explanation, with additional workflows for code quality, standards, and technical documentation using Claude, OpenAI, Gemini, and MCP servers."
     }
   ]
 }

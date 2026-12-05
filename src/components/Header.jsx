@@ -4,10 +4,10 @@ import site from '../../data/site.json';
 import ThemeToggle from './ThemeToggle';
 
 const NAV_LINKS = [
-  // { href: '#about', label: 'About' },
-  // { href: '#projects', label: 'Projects' },
-  // { href: '#experience', label: 'Experience' },
-  // { href: '#contact', label: 'Contact' },
+  { href: '#about', label: 'About' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#experience', label: 'Experience' },
+  { href: '#contact', label: 'Contact' },
 ];
 
 export default function Header() {
