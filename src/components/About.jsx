@@ -28,26 +28,32 @@ export default function About() {
           </p>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2">
+        <div className="grid gap-5 sm:grid-cols-2">
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-ink-400 dark:text-ink-500">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.12em] text-ink-400 dark:text-ink-500">
               Technical skills
             </h3>
-            <ul className="mt-3 flex flex-wrap gap-2">
+            <ul className="mt-2 grid grid-cols-2 gap-1.5">
               {site.skills.technical.map((skill) => (
-                <li key={skill} className="chip">
+                <li
+                  key={skill}
+                  className="rounded-md border border-ink-100 bg-ink-50 px-2 py-1 text-[11px] leading-tight text-ink-600 dark:border-ink-700 dark:bg-ink-800 dark:text-ink-200"
+                >
                   {skill}
                 </li>
               ))}
             </ul>
           </div>
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-ink-400 dark:text-ink-500">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.12em] text-ink-400 dark:text-ink-500">
               Soft skills
             </h3>
-            <ul className="mt-3 flex flex-wrap gap-2">
+            <ul className="mt-2 grid grid-cols-1 gap-1.5">
               {site.skills.soft.map((skill) => (
-                <li key={skill} className="chip">
+                <li
+                  key={skill}
+                  className="rounded-md border border-ink-100 bg-ink-50 px-2 py-1 text-[11px] leading-tight text-ink-600 dark:border-ink-700 dark:bg-ink-800 dark:text-ink-200"
+                >
                   {skill}
                 </li>
               ))}
